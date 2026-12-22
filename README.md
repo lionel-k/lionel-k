@@ -1,7 +1,7 @@
 # Lionel Kubwimana
 
 Software engineer and CTO.  
-I build practical software that helps businesses operate better — especially in finance, operations, and SaaS.
+I build practical software that helps businesses operate better; especially in finance, operations, and SaaS.
 
 I focus on simple, reliable systems that solve real problems and ship quickly.
 
